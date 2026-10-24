@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", serif;
+  --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --color-bg: #14120f;
+  --color-fg: #f6f1e7;
+  --color-muted: #a89b8c;
+  --color-surface: #1e1b16;
+  --color-surface-2: #2a261f;
+  --color-line: #3c362c;
+  --color-gold: #d6a45c;
+  --color-gold-ink: #3a2a12;
+  --color-clay: #c45c4a;
+  --color-ivory: #f3e6cf;
+  --color-frame: #3a2618;
+  --color-square-light: #f3e6d0;
+  --color-square-dark: #c4895a;
+  --radius-lg: 1rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-gold) 45%, transparent);
+    color: var(--color-fg);
+  }
+}
+
+.piece {
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 1px 1px rgba(28, 16, 8, 0.45));
+}
+
+.board .piece {
+  width: 86%;
+  height: 86%;
+}
+
+.sq-light {
+  background: var(--color-square-light);
+  color: var(--color-frame);
+}
+
+.sq-dark {
+  background: var(--color-square-dark);
+  color: var(--color-ivory);
+}
+
+.sq-last.sq-light {
+  background: color-mix(in srgb, var(--color-gold) 58%, var(--color-square-light));
+}
+
+.sq-last.sq-dark {
+  background: color-mix(in srgb, var(--color-gold) 46%, var(--color-square-dark));
+}
+
+.sq-selected {
+  box-shadow: inset 0 0 0 3px var(--color-fg);
+}
+
+.sq-check {
+  animation: check-pulse 1.2s ease-in-out infinite;
+}
+
+.piece-land {
+  animation: piece-land 160ms ease-out;
+}
+
+.clock-low {
+  animation: clock-pulse 1s ease-in-out infinite;
+}
+
+@keyframes check-pulse {
+  0%, 100% { box-shadow: inset 0 0 0 3px var(--color-clay); }
+  50% { box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--color-clay) 35%, transparent); }
+}
+
+@keyframes piece-land {
+  from { transform: scale(0.86); }
+  to { transform: scale(1); }
+}
+
+@keyframes clock-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sq-check,
+  .piece-land,
+  .clock-low {
+    animation: none;
+  }
+
+  .sq-check {
+    box-shadow: inset 0 0 0 3px var(--color-clay);
+  }
+}
+
+.board button {
+  touch-action: manipulation;
+}

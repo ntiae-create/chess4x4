@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+  <rect width="20" height="20" rx="4" fill="#14120f"/>
+  <g transform="translate(2 2)">
+    <rect width="4" height="4" fill="#f3e6d0"/>
+    <rect x="4" width="4" height="4" fill="#c4895a"/>
+    <rect x="8" width="4" height="4" fill="#f3e6d0"/>
+    <rect x="12" width="4" height="4" fill="#c4895a"/>
+    <rect y="4" width="4" height="4" fill="#c4895a"/>
+    <rect x="4" y="4" width="4" height="4" fill="#f3e6d0"/>
+    <rect x="8" y="4" width="4" height="4" fill="#c4895a"/>
+    <rect x="12" y="4" width="4" height="4" fill="#f3e6d0"/>
+    <rect y="8" width="4" height="4" fill="#f3e6d0"/>
+    <rect x="4" y="8" width="4" height="4" fill="#c4895a"/>
+    <rect x="8" y="8" width="4" height="4" fill="#f3e6d0"/>
+    <rect x="12" y="8" width="4" height="4" fill="#c4895a"/>
+    <rect y="12" width="4" height="4" fill="#c4895a"/>
+    <rect x="4" y="12" width="4" height="4" fill="#f3e6d0"/>
+    <rect x="8" y="12" width="4" height="4" fill="#c4895a"/>
+    <rect x="12" y="12" width="4" height="4" fill="#f3e6d0"/>
+  </g>
+  <rect x="1.25" y="1.25" width="17.5" height="17.5" fill="none" stroke="#d6a45c" stroke-width="1.25"/>
+</svg>
