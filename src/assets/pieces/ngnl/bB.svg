@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="clip"><circle cx="50" cy="50" r="46"/></clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="#171226"/>
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#8b5cf6" stroke-width="4"/>
+  <g clip-path="url(#clip)">
+    <path d="M50,12 Q26,14 24,40 Q22,66 28,92 L72,92 Q78,66 76,40 Q74,14 50,12 Z" fill="#4a3a7a"/>
+    <path d="M37,42 L28,38 L36,50 Z" fill="#f2cfae"/>
+    <path d="M63,42 L72,38 L64,50 Z" fill="#f2cfae"/>
+    <ellipse cx="50" cy="44" rx="13" ry="15" fill="#f2cfae"/>
+    <path d="M37,34 Q50,25 63,34 L62,28 Q50,20 38,28 Z" fill="#4a3a7a"/>
+    <path d="M36,32 Q32,50 36,66 Q40,52 40,38 Z" fill="#4a3a7a"/>
+    <path d="M64,32 Q68,50 64,66 Q60,52 60,38 Z" fill="#4a3a7a"/>
+    <ellipse cx="44" cy="45" rx="2.5" ry="3.5" fill="#7c3aed"/>
+    <ellipse cx="56" cy="45" rx="2.5" ry="3.5" fill="#7c3aed"/>
+    <circle cx="44" cy="45" r="1.2" fill="#1a1a1a"/>
+    <circle cx="56" cy="45" r="1.2" fill="#1a1a1a"/>
+    <path d="M46,59 Q50,61 54,59" fill="none" stroke="#8a5a3b" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M18,96 Q50,68 82,96 L82,100 L18,100 Z" fill="#241a3d"/>
+    <path d="M42,80 L50,88 L58,80 L58,74 L42,74 Z" fill="#7c3aed"/>
+  </g>
+  <circle cx="78" cy="78" r="13" fill="#c9a227"/>
+  <text x="78" y="83" font-size="15" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="#171226">B</text>
+</svg>
