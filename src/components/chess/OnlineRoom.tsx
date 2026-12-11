@@ -3,7 +3,7 @@ import { Check, Copy } from "lucide-react";
 import { useEffect, useState } from "react";
 import { MatchView } from "@/components/chess/MatchView";
 import { Shell, teamName } from "@/components/chess/Shell";
-import { actRoom, fetchRoom } from "@/lib/chess/room.server";
+import { actRoom, fetchRoom } from "@/lib/chess/room";
 import { cleanName, type Action, type PublicState, type Team, type TimeControlId } from "@/lib/chess/game";
 import { getSavedName, saveName } from "@/lib/chess/player";
 import { cn } from "@/lib/cn";

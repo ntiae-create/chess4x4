@@ -3,7 +3,7 @@ import { Cpu, Monitor, Users } from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
 import { Board } from "@/components/chess/Board";
 import { Shell } from "@/components/chess/Shell";
-import { createRoom } from "@/lib/chess/room.server";
+import { createRoom } from "@/lib/chess/room";
 import { cleanName } from "@/lib/chess/game";
 import { LOCAL_SAVE_KEY, getPlayerId, getSavedName, saveName } from "@/lib/chess/player";
 
