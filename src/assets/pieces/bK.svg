@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="color-scheme:light only" viewBox="0 0 45 45"><g fill="none" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path stroke-linejoin="miter" d="M22.5 11.6V6"/><path fill="#000" stroke-linecap="butt" stroke-linejoin="miter" d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5"/><path fill="#000" d="M11.5 37a22.3 22.3 0 0 0 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10z"/><path stroke-linejoin="miter" d="M20 8h5"/><path stroke="#ececec" d="M32 29.5s8.5-4 6-9.7C34.1 14 25 18 22.5 24.6v2.1-2.1C20 18 9.9 14 7 19.9c-2.5 5.6 4.8 9 4.8 9"/><path stroke="#ececec" d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="clip"><circle cx="50" cy="50" r="46"/></clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="#171226"/>
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#8b5cf6" stroke-width="4"/>
+  <g clip-path="url(#clip)">
+    <path d="M18,96 Q50,66 82,96 L82,100 L18,100 Z" fill="#241a3d"/>
+    <path d="M28,88 Q50,72 72,88" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+    <path d="M50,10 L54,18 L50,22 L46,18 Z" fill="#c9a227"/>
+    <path d="M50,16 L64,26 L66,44 Q67,58 58,64 Q50,68 42,64 Q33,58 34,44 L36,26 Z" fill="#0c0c12" stroke="#c9a227" stroke-width="1.5"/>
+    <path d="M40,42 Q50,37 60,42" fill="none" stroke="#e11d48" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="50" cy="41" r="2" fill="#ff2d55"/>
+  </g>
+  <circle cx="78" cy="78" r="13" fill="#c9a227"/>
+  <text x="78" y="83" font-size="15" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="#171226">K</text>
+</svg>

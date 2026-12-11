@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="color-scheme:light only" viewBox="0 0 45 45"><g fill="none" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path stroke-linejoin="miter" d="M22.5 11.63V6M20 8h5"/><path fill="#fff" stroke-linecap="butt" stroke-linejoin="miter" d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5"/><path fill="#fff" d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10z"/><path d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="clip"><circle cx="50" cy="50" r="46"/></clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="#f8f3e8"/>
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <g clip-path="url(#clip)">
+    <path d="M50,10 Q26,12 24,38 Q22,66 28,92 L72,92 Q78,66 76,38 Q74,12 50,10 Z" fill="#e8e4da"/>
+    <path d="M18,96 Q50,68 82,96 L82,100 L18,100 Z" fill="#f2ede2"/>
+    <path d="M42,80 L50,88 L58,80 L58,74 L42,74 Z" fill="#6d28d9"/>
+    <path d="M30,88 Q50,76 70,88" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+    <ellipse cx="50" cy="44" rx="13" ry="15" fill="#f3cfae"/>
+    <path d="M37,52 Q50,72 63,52 Q62,64 50,66 Q38,64 37,52 Z" fill="#e8e4da"/>
+    <path d="M37,32 Q50,26 63,32 L63,28 Q50,22 37,28 Z" fill="#c9a227"/>
+    <circle cx="50" cy="28" r="2" fill="#e11d48"/>
+    <path d="M40,40 L47,42 M60,40 L53,42" fill="none" stroke="#e8e4da" stroke-width="1.5" stroke-linecap="round"/>
+    <ellipse cx="44" cy="46" rx="2.5" ry="3.5" fill="#5b7a99"/>
+    <ellipse cx="56" cy="46" rx="2.5" ry="3.5" fill="#5b7a99"/>
+    <circle cx="44" cy="46" r="1.2" fill="#1a1a1a"/>
+    <circle cx="56" cy="46" r="1.2" fill="#1a1a1a"/>
+  </g>
+  <circle cx="78" cy="78" r="13" fill="#171226"/>
+  <text x="78" y="83" font-size="15" font-weight="bold" font-family="sans-serif" text-anchor="middle" fill="#f8f3e8">K</text>
+</svg>
